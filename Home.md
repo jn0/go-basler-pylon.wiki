@@ -1,100 +1,37 @@
 This is where we are now:
 ```
-openCamera():ok
-configureCamera():ok
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d939404c6.jpg"
-FrameCallback taken 42.564516ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f96662dfe.jpg"
+FrameCallback taken 85.546215ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d939bad49.jpg"
-FrameCallback taken 74.534022ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f966785b1.jpg"
+FrameCallback taken 66.678891ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93a3369a.jpg"
-FrameCallback taken 46.559657ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f9668f6a5.jpg"
+FrameCallback taken 67.175822ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93aadc87.jpg"
-FrameCallback taken 41.899835ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f966a7c53.jpg"
+FrameCallback taken 67.785761ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93b27ac4.jpg"
-FrameCallback taken 46.149495ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f966bff75.jpg"
+FrameCallback taken 68.187848ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93ba1cba.jpg"
-FrameCallback taken 75.050122ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f966d8360.jpg"
+FrameCallback taken 67.617465ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93bf2caa.jpg"
-FrameCallback taken 77.657752ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f966f04ac.jpg"
+FrameCallback taken 70.32234ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93c43e70.jpg"
-FrameCallback taken 71.907605ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f9670858a.jpg"
+FrameCallback taken 66.417546ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93c7997b.jpg"
-FrameCallback taken 77.656917ms
-Callback returned 0
-
-Taken image 2448x2048
-Gray value of first pixel: 255
-
-callback(w=2448, h=2048, pxt=17301505, size=5013504, buf=0xff)
+Written to "/tmp/go-basler-pylon-test/5952f96720907.jpg"
+FrameCallback taken 69.967772ms
 FrameCallback(w=2448, h=2048, pt=01080001=<EPixelType:MONO(8)0001>, size=5013504, buffer=0xff...)
-Written to "/tmp/go-basler-pylon-test/5952d93cb3a17.jpg"
-FrameCallback taken 79.726823ms
-Callback returned 0
-
-fetch(idx):ok
+Written to "/tmp/go-basler-pylon-test/5952f9673b955.jpg"
+FrameCallback taken 75.871907ms
 CloseCamera() called
-closeCamera():ok
 PASS
-ok  	_/home/jno/src/go-basler-pylon/pylon	4.629s
+ok  	_/home/jno/src/go-basler-pylon/pylon	3.089s
+jno@jno-intra:~/src/go-basler-pylon$ 
 ```
